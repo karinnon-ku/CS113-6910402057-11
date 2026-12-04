@@ -1,5 +1,6 @@
 #include <stdio.h>
 
 int main() {
-    printf("Hello world\n");
+    long n = 10000000000;
+    printf("%ld", n);
 }
