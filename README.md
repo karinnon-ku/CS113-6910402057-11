@@ -8,4 +8,5 @@
 
 ## Week 2
 - git clone
-- C input
+- C input (fgets, getchar)
+- atoi(), atol(), atof()
