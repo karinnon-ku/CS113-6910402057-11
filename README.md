@@ -10,3 +10,5 @@
 - git clone
 - C input (fgets, getchar)
 - atoi(), atol(), atof()
+- for loop, while loop
+- if-else condition
