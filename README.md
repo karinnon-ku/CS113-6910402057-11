@@ -5,3 +5,7 @@
 - C Datatypes (int, float, long, double)
 - Formatting (%d, %f, %ld, %lf)
 - Basic math arithematics function
+
+## Week 2
+- git clone
+- C input
