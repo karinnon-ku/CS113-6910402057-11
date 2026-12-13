@@ -12,12 +12,10 @@ int main() {
     }
 
     if (money > 300000) {
-        money -= 300000;
-        paid += 15000;
-        paid += money / 10;
-    } else {
-        paid = 0.05 * money;
+        paid += (money - 300000) * 0.10;
+        money = 300000;
     }
+    paid = 0.05 * money;
     
     printf("%.2f", paid);
 }
